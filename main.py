@@ -522,9 +522,9 @@ def draw_sock(c):
         eye = pt(fx + dx, fy)
         c.ellipse_poly(eye[0], eye[1], 24, 23, (255, 255, 255), angle=lean)
         c.arc(eye[0], eye[1], 24, 23, 0, 360, (90, 66, 44), 5)
-        pupil = pt(fx + dx - 11, fy + 4)
+        pupil = pt(fx + dx - 13, fy + 1)
         c.circle(pupil[0], pupil[1], 11, (36, 30, 28))
-        glint = pt(fx + dx - 14, fy)
+        glint = pt(fx + dx - 16, fy - 3)
         c.circle(glint[0], glint[1], 4, (255, 255, 255))
         lid = pt(fx + dx, fy - 3)                               # heavy lid
         c.sector(lid[0], lid[1], 25, 23, 180, 360, cream)
